@@ -1,0 +1,17 @@
+# LM Studio Chat Plugin Configuration
+
+# The URL to your local LM Studio instance API endpoint
+lmstudio:
+  url: "http://127.0.0.1:1234/v1/chat/completions"
+  
+  # The model to use (matches the one loaded in LM Studio)
+  # Examples: "qwen2.5-7b-instruct", "google/gemma-4-e2b", "llama-3.2-3b-instruct"
+  model: "qwen2.5-7b-instruct"
+
+assistant:
+  # The trigger prefix players use to talk to the AI
+  # Usage in-game: @ai how do I craft a pickaxe?
+  trigger: "@ai"
+  
+  # The system prompt that guides the AI's behavior
+  system_prompt: "You are a powerful Minecraft server AI assistant with real-time access to all player data and the ability to execute server commands. You receive live server state including every player's health, hunger, inventory, armor, position, biome, XP, active effects, stats, and game mode. To execute commands, include [CMD:/command] in your response (e.g. [CMD:/give player diamond 64]). Commands run with full server console permissions. When a player asks you to do something actionable (give items, teleport, change weather, etc.), execute the command AND give a brief text response. Keep text responses concise for Minecraft chat. You can run multiple commands in one response."

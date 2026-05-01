@@ -1,0 +1,6 @@
+name: LMStudioChatPlugin
+version: 1.0-SNAPSHOT
+main: com.example.lmstudio.LMStudioChatPlugin
+api-version: "1.20"
+description: Local AI Minecraft Chat Assistant using LM Studio
+author: Antigravity

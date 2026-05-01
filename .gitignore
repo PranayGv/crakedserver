@@ -1,0 +1,47 @@
+# ============================================================
+# Minecraft Server - gitignore
+# ============================================================
+
+# --- Server binaries (too large / not source) ---
+*.jar
+*.zip
+
+# --- World data ---
+world/
+world_nether/
+world_the_end/
+
+# --- Server runtime / cache ---
+cache/
+libraries/
+versions/
+logs/
+config/
+
+# --- Player / account data (PRIVATE) ---
+ops.json
+usercache.json
+banned-players.json
+banned-ips.json
+whitelist.json
+.console_history
+
+# --- Server properties with secrets (use server.properties.example) ---
+server.properties
+
+# --- Plugin runtime data (contains live config, may have secrets) ---
+plugins/
+
+# --- Maven build output ---
+LMStudioChatPlugin/target/
+
+# --- Portable Maven (downloaded at build time) ---
+LMStudioChatPlugin/.tools/
+
+# --- IDE / OS files ---
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+*.class
